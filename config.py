@@ -1,9 +1,14 @@
-class Config:
-    OWNER_IDS = [8026543209]
-    CREDIT = "@atharvasharmafam1 + Garv"
+import os
 
-    DB_PATH = "database.db"
-    MAX_GC = 100
+API_ID = 123456             # Replace with your API_ID
+API_HASH = "your_api_hash"  # Replace with your API_HASH
+BOT_OWNER = "charliespringfam"
 
-    SESSION_DIR = "sessions"
-    LOG_FILE = "logs/bot.log"
+DEFAULT_INTERVAL = 10  # seconds
+
+LOG_FILE = "broadcast_logs.txt"
+AUTHORIZED_USERS_FILE = "authorized_users.txt"
+SESSIONS_DIR = "sessions"
+
+if not os.path.exists(SESSIONS_DIR):
+    os.mkdir(SESSIONS_DIR)

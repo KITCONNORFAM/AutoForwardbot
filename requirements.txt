@@ -1,1 +1,9 @@
-telethon==1.28.0
+
+---
+
+### **requirements.txt**
+
+```txt
+telethon==1.29.2
+python-dotenv==1.0.0
+
