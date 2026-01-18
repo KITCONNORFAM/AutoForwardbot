@@ -1,9 +1,3 @@
-
----
-
-### **requirements.txt**
-
-```txt
-telethon==1.29.2
-python-dotenv==1.0.0
+telethon
+asyncio
 
